@@ -1,0 +1,15 @@
+# Arduino build artifacts
+*.bin
+*.elf
+*.hex
+*.map
+*.eep
+build/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local secrets (never commit credentials)
+secrets.h
+config.local.h
+.env
